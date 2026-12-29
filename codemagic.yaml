@@ -1,0 +1,8 @@
+workflows:
+  ipa:
+    name: IPA
+    instance_type: mac_mini_m2
+    scripts:
+      - unzip -o MonSport-fichiers.zip -d app && cd app && bash build.sh
+    artifacts:
+      - app/MonSport.ipa
