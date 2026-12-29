@@ -1,13 +1,13 @@
 workflows:
   ipa:
-    name: IPA
+    name: Mon Sport
     instance_type: mac_mini_m2
     scripts:
       - unzip -o MonSport-fichiers.zip -d app && cd app && bash build.sh
     artifacts:
       - app/MonSport.ipa
   budget:
-    name: Budget
+    name: Mon Budget
     instance_type: mac_mini_m2
     scripts:
       - unzip -o MonBudget-fichiers.zip -d budget && cd budget && bash build.sh
