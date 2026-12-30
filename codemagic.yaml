@@ -13,3 +13,10 @@ workflows:
       - unzip -o MonBudget-fichiers.zip -d budget && cd budget && bash build.sh
     artifacts:
       - budget/MonBudget.ipa
+  suivi:
+    name: Suivi de compte
+    instance_type: mac_mini_m2
+    scripts:
+      - unzip -o SuiviDeCompte-fichiers.zip -d suivi && cd suivi && bash build.sh
+    artifacts:
+      - suivi/SuiviDeCompte.ipa
